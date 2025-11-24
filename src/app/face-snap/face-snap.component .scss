@@ -1,0 +1,31 @@
+.face-snap-card {
+  width: 50%;
+  margin: 20px auto;
+  padding: 20px;
+  box-shadow: lightgray 4px 4px 20px;
+  border-radius: 10px;
+  text-align: center;
+
+  img {
+    width: 100%;
+    border-radius: 10px;
+  }
+
+  button {
+    background-color: transparent;
+    padding: 5px 10px;
+    border: none;
+    box-shadow: lightgray 3px 3px 7px;
+    margin-top: 10px;
+    cursor: pointer;
+  }
+}
+
+.snapped {
+  background-color: rgba(lightgreen, 0.3);
+  color: darkgreen;
+
+  button {
+    box-shadow: lightgreen 3px 3px 7px;
+  }
+}
